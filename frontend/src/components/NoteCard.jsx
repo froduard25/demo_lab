@@ -13,7 +13,7 @@ function NoteCard({ note, onEdit, onDelete }) {
         <small>Created: {date}</small>
       </div>
       <div className='card-actions'>
-        <button onClick={onEdit} className='edit'>Edit</button>
+        <button onClick={onEdit} className='edit'>Edit Or Save</button>
         <button onClick={onDelete} className='delete'>Delete</button>
       </div>
     </div>
