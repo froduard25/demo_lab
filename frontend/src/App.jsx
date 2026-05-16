@@ -3,7 +3,7 @@ import NoteForm from './components/NoteForm'
 import NoteCard from './components/NoteCard'
 import './App.css'
 
-const API_URL = 'http://localhost:5000/api/notes'
+const API_URL = 'https://demo-lab.onrender.com/api/notes'
 
 function App() {
   const [notes, setNotes] = useState([]) // all notes
